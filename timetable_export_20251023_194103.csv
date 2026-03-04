@@ -1,0 +1,135 @@
+Section,Subject,Teacher,Day,Time Slot,Room,Room Type
+--- AIML-A ---,,,,,,
+AIML-A,ML Lab,Mr. Kiran Kumar,Monday,10:00-11:00,112A,Lab
+AIML-A,Machine Learning,Prof. Meenakshi Rao,Monday,11:00-12:00,316A,Classroom
+AIML-A,ML Lab,Mr. Kiran Kumar,Monday,1:50-2:50,101A,Lab
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Monday,2:50-3:50,316A,Classroom
+AIML-A,Operating Systems,Mrs. Shalini Devi,Monday,9:00-10:00,317A,Classroom
+AIML-A,Machine Learning,Prof. Meenakshi Rao,Tuesday,10:00-11:00,309A,Classroom
+AIML-A,Computer Networks,Dr. Naveen Goud,Tuesday,11:00-12:00,315A,Classroom
+AIML-A,ML Lab,Mr. Kiran Kumar,Tuesday,1:50-2:50,112A,Lab
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Tuesday,2:50-3:50,317A,Classroom
+AIML-A,AI Lab,Ms. Anusha Patil,Tuesday,9:00-10:00,11A,Lab
+AIML-A,ML Lab,Mr. Kiran Kumar,Wednesday,10:00-11:00,101A,Lab
+AIML-A,Computer Networks,Dr. Naveen Goud,Wednesday,11:00-12:00,309A,Classroom
+AIML-A,Operating Systems,Mrs. Shalini Devi,Wednesday,1:50-2:50,317A,Classroom
+AIML-A,AI Lab,Ms. Anusha Patil,Wednesday,2:50-3:50,07A,Lab
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Wednesday,9:00-10:00,317A,Classroom
+AIML-A,DBMS Lab,Ms. Divya Sharma,Thursday,10:00-11:00,101A,Lab
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Thursday,11:00-12:00,315A,Classroom
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Thursday,1:50-2:50,317A,Classroom
+AIML-A,Artificial Intelligence,Dr. Suresh Kumar,Thursday,2:50-3:50,315A,Classroom
+AIML-A,ML Lab,Mr. Kiran Kumar,Thursday,9:00-10:00,110A,Lab
+AIML-A,DBMS Lab,Ms. Divya Sharma,Friday,10:00-11:00,07A,Lab
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Friday,11:00-12:00,315A,Classroom
+AIML-A,Computer Networks,Dr. Naveen Goud,Friday,1:50-2:50,316A,Classroom
+AIML-A,Database Management Systems,Mr. Rajesh Reddy,Friday,2:50-3:50,316A,Classroom
+AIML-A,Computer Networks,Dr. Naveen Goud,Friday,9:00-10:00,315A,Classroom
+,,,,,,
+--- AIML-B ---,,,,,,
+AIML-B,Computer Networks,Dr. Naveen Goud,Monday,10:00-11:00,315A,Classroom
+AIML-B,ML Lab,Mr. Kiran Kumar,Monday,11:00-12:00,11A,Lab
+AIML-B,DBMS Lab,Ms. Divya Sharma,Monday,1:50-2:50,110A,Lab
+AIML-B,AI Lab,Ms. Anusha Patil,Monday,2:50-3:50,112A,Lab
+AIML-B,Operating Systems,Mrs. Shalini Devi,Monday,9:00-10:00,314A,Classroom
+AIML-B,Artificial Intelligence,Dr. Suresh Kumar,Tuesday,10:00-11:00,309A,Classroom
+AIML-B,Computer Networks,Dr. Naveen Goud,Tuesday,11:00-12:00,314A,Classroom
+AIML-B,Computer Networks,Dr. Naveen Goud,Tuesday,1:50-2:50,317A,Classroom
+AIML-B,ML Lab,Mr. Kiran Kumar,Tuesday,2:50-3:50,101A,Lab
+AIML-B,Database Management Systems,Mr. Rajesh Reddy,Tuesday,9:00-10:00,309A,Classroom
+AIML-B,Machine Learning,Prof. Meenakshi Rao,Wednesday,10:00-11:00,314A,Classroom
+AIML-B,Machine Learning,Prof. Meenakshi Rao,Wednesday,11:00-12:00,309A,Classroom
+AIML-B,Operating Systems,Mrs. Shalini Devi,Wednesday,1:50-2:50,314A,Classroom
+AIML-B,Computer Networks,Dr. Naveen Goud,Wednesday,2:50-3:50,314A,Classroom
+AIML-B,ML Lab,Mr. Kiran Kumar,Wednesday,9:00-10:00,11A,Lab
+AIML-B,Operating Systems,Mrs. Shalini Devi,Thursday,10:00-11:00,315A,Classroom
+AIML-B,Machine Learning,Prof. Meenakshi Rao,Thursday,11:00-12:00,309A,Classroom
+AIML-B,AI Lab,Ms. Anusha Patil,Thursday,1:50-2:50,11A,Lab
+AIML-B,ML Lab,Mr. Kiran Kumar,Thursday,2:50-3:50,110A,Lab
+AIML-B,Computer Networks,Dr. Naveen Goud,Thursday,9:00-10:00,316A,Classroom
+AIML-B,Artificial Intelligence,Dr. Suresh Kumar,Friday,10:00-11:00,309A,Classroom
+AIML-B,Computer Networks,Dr. Naveen Goud,Friday,11:00-12:00,309A,Classroom
+AIML-B,Machine Learning,Prof. Meenakshi Rao,Friday,1:50-2:50,315A,Classroom
+AIML-B,Database Management Systems,Mr. Rajesh Reddy,Friday,2:50-3:50,317A,Classroom
+AIML-B,Machine Learning,Prof. Meenakshi Rao,Friday,9:00-10:00,315A,Classroom
+,,,,,,
+--- AIML-C ---,,,,,,
+AIML-C,Machine Learning,Prof. Meenakshi Rao,Monday,10:00-11:00,314A,Classroom
+AIML-C,Artificial Intelligence,Dr. Suresh Kumar,Monday,11:00-12:00,317A,Classroom
+AIML-C,Operating Systems,Mrs. Shalini Devi,Monday,1:50-2:50,314A,Classroom
+AIML-C,Artificial Intelligence,Dr. Suresh Kumar,Monday,2:50-3:50,315A,Classroom
+AIML-C,Database Management Systems,Mr. Rajesh Reddy,Monday,9:00-10:00,309A,Classroom
+AIML-C,Computer Networks,Dr. Naveen Goud,Tuesday,10:00-11:00,309A,Classroom
+AIML-C,Operating Systems,Mrs. Shalini Devi,Tuesday,11:00-12:00,314A,Classroom
+AIML-C,Operating Systems,Mrs. Shalini Devi,Tuesday,1:50-2:50,315A,Classroom
+AIML-C,AI Lab,Ms. Anusha Patil,Tuesday,2:50-3:50,05A,Lab
+AIML-C,ML Lab,Mr. Kiran Kumar,Tuesday,9:00-10:00,101A,Lab
+AIML-C,Database Management Systems,Mr. Rajesh Reddy,Wednesday,10:00-11:00,317A,Classroom
+AIML-C,Computer Networks,Dr. Naveen Goud,Wednesday,11:00-12:00,317A,Classroom
+AIML-C,AI Lab,Ms. Anusha Patil,Wednesday,1:50-2:50,101A,Lab
+AIML-C,Database Management Systems,Mr. Rajesh Reddy,Wednesday,2:50-3:50,315A,Classroom
+AIML-C,Computer Networks,Dr. Naveen Goud,Wednesday,9:00-10:00,317A,Classroom
+AIML-C,Artificial Intelligence,Dr. Suresh Kumar,Thursday,10:00-11:00,317A,Classroom
+AIML-C,Database Management Systems,Mr. Rajesh Reddy,Thursday,11:00-12:00,317A,Classroom
+AIML-C,AI Lab,Ms. Anusha Patil,Thursday,1:50-2:50,101A,Lab
+AIML-C,Machine Learning,Prof. Meenakshi Rao,Thursday,2:50-3:50,316A,Classroom
+AIML-C,ML Lab,Mr. Kiran Kumar,Thursday,9:00-10:00,05A,Lab
+AIML-C,ML Lab,Mr. Kiran Kumar,Friday,10:00-11:00,101A,Lab
+AIML-C,Database Management Systems,Mr. Rajesh Reddy,Friday,11:00-12:00,309A,Classroom
+AIML-C,AI Lab,Ms. Anusha Patil,Friday,1:50-2:50,110A,Lab
+AIML-C,DBMS Lab,Ms. Divya Sharma,Friday,2:50-3:50,112A,Lab
+AIML-C,Artificial Intelligence,Dr. Suresh Kumar,Friday,9:00-10:00,316A,Classroom
+,,,,,,
+--- AIML-D ---,,,,,,
+AIML-D,Computer Networks,Dr. Naveen Goud,Monday,10:00-11:00,314A,Classroom
+AIML-D,ML Lab,Mr. Kiran Kumar,Monday,11:00-12:00,112A,Lab
+AIML-D,Computer Networks,Dr. Naveen Goud,Monday,1:50-2:50,317A,Classroom
+AIML-D,AI Lab,Ms. Anusha Patil,Monday,2:50-3:50,110A,Lab
+AIML-D,Operating Systems,Mrs. Shalini Devi,Monday,9:00-10:00,316A,Classroom
+AIML-D,Computer Networks,Dr. Naveen Goud,Tuesday,10:00-11:00,317A,Classroom
+AIML-D,AI Lab,Ms. Anusha Patil,Tuesday,11:00-12:00,110A,Lab
+AIML-D,ML Lab,Mr. Kiran Kumar,Tuesday,1:50-2:50,07A,Lab
+AIML-D,AI Lab,Ms. Anusha Patil,Tuesday,2:50-3:50,07A,Lab
+AIML-D,Database Management Systems,Mr. Rajesh Reddy,Tuesday,9:00-10:00,309A,Classroom
+AIML-D,Machine Learning,Prof. Meenakshi Rao,Wednesday,10:00-11:00,317A,Classroom
+AIML-D,Artificial Intelligence,Dr. Suresh Kumar,Wednesday,11:00-12:00,314A,Classroom
+AIML-D,Operating Systems,Mrs. Shalini Devi,Wednesday,1:50-2:50,316A,Classroom
+AIML-D,AI Lab,Ms. Anusha Patil,Wednesday,2:50-3:50,11A,Lab
+AIML-D,AI Lab,Ms. Anusha Patil,Wednesday,9:00-10:00,110A,Lab
+AIML-D,AI Lab,Ms. Anusha Patil,Thursday,10:00-11:00,07A,Lab
+AIML-D,Database Management Systems,Mr. Rajesh Reddy,Thursday,11:00-12:00,316A,Classroom
+AIML-D,AI Lab,Ms. Anusha Patil,Thursday,1:50-2:50,101A,Lab
+AIML-D,AI Lab,Ms. Anusha Patil,Thursday,2:50-3:50,11A,Lab
+AIML-D,Machine Learning,Prof. Meenakshi Rao,Thursday,9:00-10:00,309A,Classroom
+AIML-D,AI Lab,Ms. Anusha Patil,Friday,10:00-11:00,112A,Lab
+AIML-D,AI Lab,Ms. Anusha Patil,Friday,11:00-12:00,112A,Lab
+AIML-D,Operating Systems,Mrs. Shalini Devi,Friday,1:50-2:50,316A,Classroom
+AIML-D,Artificial Intelligence,Dr. Suresh Kumar,Friday,2:50-3:50,317A,Classroom
+AIML-D,DBMS Lab,Ms. Divya Sharma,Friday,9:00-10:00,110A,Lab
+,,,,,,
+--- AIML-E ---,,,,,,
+AIML-E,ML Lab,Mr. Kiran Kumar,Monday,10:00-11:00,112A,Lab
+AIML-E,Operating Systems,Mrs. Shalini Devi,Monday,11:00-12:00,316A,Classroom
+AIML-E,Machine Learning,Prof. Meenakshi Rao,Monday,1:50-2:50,316A,Classroom
+AIML-E,DBMS Lab,Ms. Divya Sharma,Monday,2:50-3:50,101A,Lab
+AIML-E,DBMS Lab,Ms. Divya Sharma,Monday,9:00-10:00,05A,Lab
+AIML-E,Computer Networks,Dr. Naveen Goud,Tuesday,10:00-11:00,316A,Classroom
+AIML-E,DBMS Lab,Ms. Divya Sharma,Tuesday,11:00-12:00,11A,Lab
+AIML-E,AI Lab,Ms. Anusha Patil,Tuesday,1:50-2:50,101A,Lab
+AIML-E,Machine Learning,Prof. Meenakshi Rao,Tuesday,2:50-3:50,315A,Classroom
+AIML-E,ML Lab,Mr. Kiran Kumar,Tuesday,9:00-10:00,11A,Lab
+AIML-E,DBMS Lab,Ms. Divya Sharma,Wednesday,10:00-11:00,101A,Lab
+AIML-E,ML Lab,Mr. Kiran Kumar,Wednesday,11:00-12:00,05A,Lab
+AIML-E,Artificial Intelligence,Dr. Suresh Kumar,Wednesday,1:50-2:50,309A,Classroom
+AIML-E,Artificial Intelligence,Dr. Suresh Kumar,Wednesday,2:50-3:50,316A,Classroom
+AIML-E,Computer Networks,Dr. Naveen Goud,Wednesday,9:00-10:00,315A,Classroom
+AIML-E,DBMS Lab,Ms. Divya Sharma,Thursday,10:00-11:00,112A,Lab
+AIML-E,Machine Learning,Prof. Meenakshi Rao,Thursday,11:00-12:00,309A,Classroom
+AIML-E,Artificial Intelligence,Dr. Suresh Kumar,Thursday,1:50-2:50,316A,Classroom
+AIML-E,Machine Learning,Prof. Meenakshi Rao,Thursday,2:50-3:50,316A,Classroom
+AIML-E,ML Lab,Mr. Kiran Kumar,Thursday,9:00-10:00,110A,Lab
+AIML-E,Computer Networks,Dr. Naveen Goud,Friday,10:00-11:00,314A,Classroom
+AIML-E,ML Lab,Mr. Kiran Kumar,Friday,11:00-12:00,05A,Lab
+AIML-E,DBMS Lab,Ms. Divya Sharma,Friday,1:50-2:50,11A,Lab
+AIML-E,Artificial Intelligence,Dr. Suresh Kumar,Friday,2:50-3:50,314A,Classroom
+AIML-E,Artificial Intelligence,Dr. Suresh Kumar,Friday,9:00-10:00,317A,Classroom
